@@ -27,6 +27,7 @@ I use Linux as my daily system and practice in virtual labs: routers, firewalls,
 
 **Systems:** Linux (CachyOS / Arch, Debian, Ubuntu) · systemd · Bash  
 **Networking:** TCP/IP · subnets · nftables · NAT · DHCP / DNS (dnsmasq) · GNS3 · Cisco Packet Tracer · Wireshark  
+**Security:** nftables firewall (default-drop) · DMZ isolation · ufw · SSH keys (ed25519) + jump host  
 **Virtualization:** KVM / QEMU · libvirt · cloud-init · Podman · Docker  
 **Languages:** Python · Rust · Bash · SQL · Java
 
